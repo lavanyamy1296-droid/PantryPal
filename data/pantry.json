@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "id": "demo1",
+      "name": "Basmati Rice",
+      "category": "Grains",
+      "quantity": "2 kg",
+      "expiry": "2027-03-15"
+    },
+    {
+      "id": "demo2",
+      "name": "Milk",
+      "category": "Dairy",
+      "quantity": "1 litre",
+      "expiry": "2026-12-29"
+    },
+    {
+      "id": "demo3",
+      "name": "Tomatoes",
+      "category": "Vegetables",
+      "quantity": "6 pieces",
+      "expiry": "2026-12-27"
+    }
+  ],
+  "shopping": [
+    {
+      "id": "shop1",
+      "name": "Cooking oil",
+      "done": false
+    },
+    {
+      "id": "shop2",
+      "name": "Toor dal",
+      "done": false
+    }
+  ]
+}

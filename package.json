@@ -1,0 +1,10 @@
+{
+  "name": "pantrypal",
+  "version": "1.0.0",
+  "description": "Pantry inventory and grocery planner",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
